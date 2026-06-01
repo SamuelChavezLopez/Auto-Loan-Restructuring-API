@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "Auto Loan Restructuring API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Evaluate Auto Loan",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "x-b3-traceid", "value": "123456" },
+          { "key": "x-b3-spanid", "value": "abcdef" },
+          { "key": "x-channel-id", "value": "Mobile" },
+          { "key": "sub-channel-id", "value": "MobileApp-iOS" },
+          { "key": "x-originating-appl-code", "value": "B757" },
+          { "key": "x-country-code", "value": "MX" },
+          { "key": "x-api-version", "value": "1" },
+          { "key": "x-user-context", "value": "token123" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/v1/product/credit-facility/auto-loan/restructuring/evaluate",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": [
+            "v1",
+            "product",
+            "credit-facility",
+            "auto-loan",
+            "restructuring",
+            "evaluate"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"outstanding_balance\": {\n    \"amount\": \"42820.17\",\n    \"currency\": \"mxn\"\n  },\n  \"interest_rate\": \"15.00\",\n  \"tenor_months\": 12,\n  \"remaining_term\": 7,\n  \"is_zero_rate\": \"Y\",\n  \"payment_commitment\": {\n    \"amount\": \"10000.00\",\n    \"currency\": \"mxn\",\n    \"date\": \"2026-04-28\"\n  },\n  \"insurance\": {\n    \"amount\": \"24580.00\",\n    \"currency\": \"mxn\"\n  }\n}"
+        }
+      }
+    }
+  ]
+}

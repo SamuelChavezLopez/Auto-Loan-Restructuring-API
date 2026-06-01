@@ -1,0 +1,4 @@
+com/autoloan/service/CalculationServiceTest.class
+com/autoloan/service/AutoLoanServiceTest.class
+com/autoloan/validator/AutoLoanValidatorTest.class
+com/autoloan/integration/AutoLoanIntegrationTest.class

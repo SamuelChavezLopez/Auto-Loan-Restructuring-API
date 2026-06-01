@@ -1,0 +1,68 @@
+{
+  "groups": [
+    {
+      "name": "auto-loan",
+      "type": "com.autoloan.config.AutoLoanConfig",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.constants",
+      "type": "com.autoloan.config.AutoLoanConfig$Constants",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.rules",
+      "type": "com.autoloan.config.AutoLoanConfig$Rules",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "auto-loan.constants.cien",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autoloan.config.AutoLoanConfig$Constants"
+    },
+    {
+      "name": "auto-loan.constants.days-month",
+      "type": "java.lang.Double",
+      "sourceType": "com.autoloan.config.AutoLoanConfig$Constants"
+    },
+    {
+      "name": "auto-loan.constants.days-year",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autoloan.config.AutoLoanConfig$Constants"
+    },
+    {
+      "name": "auto-loan.decimals-out",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.interest-rate-default",
+      "type": "java.math.BigDecimal",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.rounding-method",
+      "type": "java.lang.String",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.rules.payment-commitment-required",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.autoloan.config.AutoLoanConfig$Rules",
+      "defaultValue": false
+    },
+    {
+      "name": "auto-loan.tenor-matrix",
+      "type": "java.util.List<com.autoloan.config.AutoLoanConfig$TenorRule>",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    },
+    {
+      "name": "auto-loan.zero-rate",
+      "type": "java.math.BigDecimal",
+      "sourceType": "com.autoloan.config.AutoLoanConfig"
+    }
+  ],
+  "hints": []
+}

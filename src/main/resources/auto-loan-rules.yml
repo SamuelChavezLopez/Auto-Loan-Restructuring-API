@@ -1,0 +1,47 @@
+auto-loan:
+  interest-rate-default: 9.00
+  zero-rate: 0.1
+  decimals-out: 2
+  rounding-method: TRUNCATE
+  constants:
+    days-year: 360
+    days-month: 30.5
+    cien: 100
+  rules:
+    payment-commitment-required: true
+  tenor-matrix:
+    - id: 1
+      remaining-term-from: 1
+      remaining-term-to: 6
+      available-tenors: [12, 24, 36, 48, 60, 72]
+      interest-rate: 9
+      currency: mxn
+      active: true
+    - id: 2
+      remaining-term-from: 7
+      remaining-term-to: 12
+      available-tenors: [12, 24, 36, 48, 60, 72]
+      interest-rate: 9
+      currency: mxn
+      active: true
+    - id: 3
+      remaining-term-from: 13
+      remaining-term-to: 18
+      available-tenors: [12, 24, 36, 48, 60, 72]
+      interest-rate: 9
+      currency: mxn
+      active: true
+    - id: 4
+      remaining-term-from: 19
+      remaining-term-to: 36
+      available-tenors: [24, 36, 48, 60, 72]
+      interest-rate: 9
+      currency: mxn
+      active: true
+    - id: 5
+      remaining-term-from: 37
+      remaining-term-to: 999
+      available-tenors: [48, 60, 72]
+      interest-rate: 9
+      currency: mxn
+      active: true
